@@ -1,0 +1,1 @@
+"""PowerPoint AppScript automation modules for MCP."""
